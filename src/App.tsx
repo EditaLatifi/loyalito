@@ -63,8 +63,8 @@ function App() {
   ];
 
   const stats = [
-    { number: "10K+", label: "Active Businesses", icon: Users },
-    { number: "2M+", label: "Happy Customers", icon: Heart },
+    { number: "20", label: "Active Businesses", icon: Users },
+    { number: "200", label: "Happy Customers", icon: Heart },
     { number: "95%", label: "Retention Rate", icon: TrendingUp },
     { number: "24/7", label: "Support", icon: Clock }
   ];
